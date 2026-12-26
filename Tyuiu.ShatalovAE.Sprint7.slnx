@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Project.V14/Project.V14.csproj" />
+  <Project Path="Tyuiu.ShatalovAE.Sprint7.Project.V14.Lib/Tyuiu.ShatalovAE.Sprint7.Project.V14.Lib.csproj" Id="bfdb82a3-9cc8-46b2-989a-04d133d9d5d7" />
+  <Project Path="Tyuiu.ShatalovAE.Sprint7.Project.V14.Test/Tyuiu.ShatalovAE.Sprint7.Project.V14.Test.csproj" Id="591a2677-8c13-49af-b05e-d128a3d2aa8c" />
+</Solution>
